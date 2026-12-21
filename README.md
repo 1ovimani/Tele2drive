@@ -1,6 +1,10 @@
-# Tele2Drive
+# Tele2Drive – Telegram Cloud Storage & Android File Manager
 
-**A Telegram-powered cloud storage and file manager for Android.**
+**Tele2Drive is an Android Telegram cloud storage app, file manager, media streamer, and Wi-Fi FTP transfer tool.** Store and organize files in a private Telegram channel, upload and download documents, photos, videos and audio, create share links, and stream supported media.
+
+[**Download Tele2Drive APK (v1.3)**](https://github.com/1ovimani/Tele2drive/releases/download/v1.3/Tele2Drive-v1.3-32bit.apk) · [All Releases](https://github.com/1ovimani/Tele2drive/releases) · [Installation Guide](docs/INSTALLATION_EN.md) · [বাংলা নির্দেশিকা](docs/INSTALLATION_BN.md)
+
+**Search terms:** Tele2Drive APK, Tele2Drive Android app, Telegram cloud storage for Android, Telegram file manager, Telegram media streaming, Android FTP file transfer, Telegram video player.
 
 Tele2Drive helps you manage files stored in a private Telegram channel, upload and download files, share links, stream media, and transfer files over Wi-Fi using FTP.
 
@@ -89,3 +93,33 @@ Tele2Drive is an independent third-party application and is not affiliated with,
 
 **YouTube:** [@kheyatori-2151](https://youtube.com/@kheyatori-2151)  
 **Telegram:** [@msi_bg](https://t.me/msi_bg)
+
+
+## Why use Tele2Drive?
+
+Tele2Drive brings Telegram-backed file storage and everyday file management together in one Android app. It is designed for people who want to organize files, transfer them between phone and computer, share files through Telegram links, and play supported media without downloading the complete file first.
+
+## Frequently asked questions
+
+### What is Tele2Drive?
+Tele2Drive is an Android file manager that uses a private Telegram channel as its storage backend and provides upload, download, sharing, streaming, and FTP features.
+
+### Where can I download Tele2Drive APK?
+Download the current v1.3 32-bit ARM APK from the [official GitHub Release](https://github.com/1ovimani/Tele2drive/releases/tag/v1.3). Check device compatibility before installing.
+
+### Is Tele2Drive a Telegram client?
+No. Tele2Drive is an independent third-party Android application that uses Telegram services for its storage workflow. It is not an official Telegram app.
+
+### Does Tele2Drive support video streaming?
+The app supports streaming playback for supported audio and video files, subject to Telegram, codec, network, and device limitations.
+
+### Can I transfer files between Android and PC?
+Yes. The app includes an FTP transfer feature for moving files over a shared Wi-Fi network using compatible FTP clients.
+
+### Is cloud storage really unlimited?
+The app uses Telegram channels as its storage backend. Actual storage availability, file-size limits, transfer speed, and account eligibility are controlled by Telegram and may change. “Unlimited” does not override Telegram's limits or policies.
+
+## Tele2Drive search keywords
+
+Tele2Drive, Tele2Drive APK download, Tele2Drive Android, Telegram cloud storage, Telegram file storage, Telegram file manager Android, cloud file manager, Android file manager, Telegram media player, Telegram video streaming, audio streaming Android, FTP file transfer Android, Wi-Fi file transfer, share files with Telegram, private Telegram channel storage.
+
