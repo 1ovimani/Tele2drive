@@ -53,6 +53,10 @@ The currently supplied build is named **Tele2Drive-v1.3-32bit.apk** and is inten
 
 See the [Bangla installation guide](docs/INSTALLATION_BN.md) or [English installation guide](docs/INSTALLATION_EN.md).
 
+### Telegram API and account setup
+
+Tele2Drive requires users to provide their own Telegram API credentials and sign in with their Telegram account. Follow the detailed [Bangla Telegram API setup guide](docs/TELEGRAM_API_SETUP_BN.md) or [English Telegram API setup guide](docs/TELEGRAM_API_SETUP_EN.md). Obtain credentials only from [Telegram's official developer portal](https://my.telegram.org). Never share API hashes, login codes, 2-Step Verification passwords, or session files.
+
 ## Important notes
 
 - “Unlimited cloud storage” describes the app's storage model; actual availability, upload size, download speed, and access remain subject to Telegram's current limits, account status, policies, and network conditions.
