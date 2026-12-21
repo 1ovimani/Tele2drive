@@ -87,5 +87,5 @@ Tele2Drive is an independent third-party application and is not affiliated with,
 **GitHub:** [@1ovimani](https://github.com/1ovimani)  
 **Facebook:** [facebook.com/ras.sharif](https://facebook.com/ras.sharif)
 
-**YouTube:** Add channel link  
-**Telegram:** Add channel/group link
+**YouTube:** [@kheyatori-2151](https://youtube.com/@kheyatori-2151)  
+**Telegram:** [@msi_bg](https://t.me/msi_bg)
