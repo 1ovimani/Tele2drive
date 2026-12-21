@@ -10,6 +10,10 @@ Tele2Drive একটি Android অ্যাপ, যা Telegram-এর private 
 4. Android অনুমতি চাইলে ব্যবহৃত Browser বা File Manager-এর জন্য সাময়িকভাবে “Install unknown apps” অনুমতি দিন।
 5. Install শেষ হলে অ্যাপ খুলে অ্যাপের ভেতরের Telegram/API সেটআপ নির্দেশনা অনুসরণ করুন।
 
+## Telegram API ও Account সেটআপ
+
+প্রথমবার ব্যবহারের সময় নিজের Telegram API ID, API Hash এবং Telegram Account দিয়ে সংযোগ করতে হবে। সম্পূর্ণ ধাপের জন্য [বাংলা Telegram API Setup Guide](TELEGRAM_API_SETUP_BN.md) অথবা [English Guide](TELEGRAM_API_SETUP_EN.md) দেখুন। API Hash, login code, 2FA password বা session file কাউকে দেবেন না।
+
 ## v1.3 APK সম্পর্কে
 এই প্রকল্পের জন্য সরবরাহ করা ফাইলের নাম: `Tele2Drive-v1.3-32bit.apk`। ফাইলের নাম অনুযায়ী এটি 32-bit ARM build। সব Android ফোনে এটি চলবে—এমন নিশ্চয়তা নেই। আপনার ডিভাইসের architecture ও Android version-এর সঙ্গে মিলিয়ে নিন।
 
