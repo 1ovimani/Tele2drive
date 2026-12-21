@@ -81,4 +81,11 @@ Tele2Drive is an independent third-party application and is not affiliated with,
 - Never include passwords, API hashes, login codes, session data, or private Telegram links in a report.
 
 ---
-**Maintainer:** [@1ovimani](https://github.com/1ovimani)
+## Developer
+
+**Developer:** Md. Shariful Islam  
+**GitHub:** [@1ovimani](https://github.com/1ovimani)  
+**Facebook:** [facebook.com/ras.sharif](https://facebook.com/ras.sharif)
+
+**YouTube:** Add channel link  
+**Telegram:** Add channel/group link
